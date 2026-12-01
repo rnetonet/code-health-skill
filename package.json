@@ -1,0 +1,14 @@
+{
+  "name": "code-health-agent-skill",
+  "version": "1.0.0",
+  "description": "An Agent Skill for practical code review and refactoring based on the Google Testing Blog Code Health series.",
+  "files": [
+    "skills/code-health/"
+  ],
+  "keywords": [
+    "agent-skill",
+    "code-health",
+    "code-review",
+    "refactoring"
+  ]
+}
